@@ -1,0 +1,55 @@
+:root {
+  --bg: #0f0f12;
+  --bg-elevated: #16161b;
+  --bg-card: #1c1c22;
+  --border: #2a2a32;
+  --text: #f4f4f5;
+  --text-muted: #a1a1aa;
+  --accent: #22c55e;
+  --accent-dim: #16a34a;
+  --loss: #ef4444;
+  --loss-dim: #dc2626;
+  --pro: #a78bfa;
+  --radius: 12px;
+  --radius-sm: 8px;
+  --font: 'DM Sans', system-ui, sans-serif;
+}
+
+* {
+  box-sizing: border-box;
+}
+
+html {
+  font-size: 16px;
+  -webkit-font-smoothing: antialiased;
+}
+
+body {
+  margin: 0;
+  font-family: var(--font);
+  background: var(--bg);
+  color: var(--text);
+  min-height: 100vh;
+  line-height: 1.5;
+}
+
+#root {
+  min-height: 100vh;
+}
+
+button {
+  font-family: inherit;
+  cursor: pointer;
+}
+
+input, select, textarea {
+  font-family: inherit;
+}
+
+a {
+  color: var(--accent);
+  text-decoration: none;
+}
+
+.profit { color: var(--accent); }
+.loss { color: var(--loss); }
